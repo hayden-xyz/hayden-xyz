@@ -30,9 +30,6 @@
       url = "github:FlameFlag/nixcord";
       #inputs.nixpkgs.follows = "nixpkgs";
     };
-    millennium = {
-      url = "github:SteamClientHomebrew/Millennium?dir=packages/nix";
-    };
     galaxybook-fixes = {
       url = "github:Andycodeman/samsung-galaxy-book-linux-fixes";
       flake = false;
@@ -83,7 +80,6 @@
             ./theme
             {
               nixpkgs.overlays = [
-                inputs.millennium.overlays.default
                 nix-cachyos-kernel.overlays.pinned
                 inputs.tidaLuna.overlays.default
               ];

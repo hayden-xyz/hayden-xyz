@@ -6,6 +6,7 @@
     "${inputs.galaxybook-fixes}/nixos/speaker-fix-940xfg.nix" # galaxy book 3 pro speaker fix
     "${inputs.galaxybook-fixes}/nixos/ov02c10-26mhz-fix.nix" # trying to get the camera to work ( mf still doesnt fucking work >:/ )
     ./hardware-configuration.nix
+    ./fingerprint.nix
   ];
 
   hardware = {

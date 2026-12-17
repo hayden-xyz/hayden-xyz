@@ -30,5 +30,11 @@
       ## Document editing ##
       libreoffice-qt
     ];
+    # Explicitly enable fingerprint authentication for sudo and common login managers
+    security.pam.services = {
+      sudo.fprintAuth = true;
+      login.fprintAuth = true;
+      plasmalogin.fprintAuth = true;
+    };
   };
 }

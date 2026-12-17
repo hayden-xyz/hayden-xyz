@@ -41,6 +41,19 @@
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };
+    plasma-manager = {
+      url = "github:nix-community/plasma-manager";
+      inputs.nixpkgs.follows = "nixpkgs";
+      inputs.home-manager.follows = "home-manager";
+    };
+    libfprint-sdcp-patch = {
+      url = "github:madeitdisfar/libfprint-sdcp";
+      flake = false;
+    };
+    libfprint-sdcp = {
+      url = "git+https://gitlab.freedesktop.org/libfprint/libfprint.git?ref=feature/sdcp-v2";
+      flake = false;
+    };
   };
 
   outputs = {
@@ -50,6 +63,7 @@
     #chaotic,
     catppuccin,
     home-manager,
+    plasma-manager,
     nix-cachyos-kernel,
     galaxybook-fixes,
     auto-cpufreq,
@@ -92,6 +106,9 @@
                     homeModule
                   ];
                 };
+                sharedModules = [
+                  plasma-manager.homeModules.plasma-manager
+                ];
                 extraSpecialArgs = {
                   inherit inputs stable;
                 };

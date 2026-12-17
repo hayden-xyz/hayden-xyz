@@ -12,6 +12,7 @@
 
     ## stress testing ##
     memtest_vulkan
+    s-tui
 
     ## ttys ##
     ghostty

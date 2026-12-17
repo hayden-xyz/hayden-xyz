@@ -54,6 +54,10 @@
       url = "git+https://gitlab.freedesktop.org/libfprint/libfprint.git?ref=feature/sdcp-v2";
       flake = false;
     };
+    ov02c10-fix = {
+      url = "github:abdallah-alkanani/galaxybook3-ov02c10-fix";
+      flake = false;
+    };
   };
 
   outputs = {

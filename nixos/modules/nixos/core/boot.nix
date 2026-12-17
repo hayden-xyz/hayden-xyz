@@ -8,7 +8,7 @@
   boot.loader.limine = {
     enable = true;
     package = pkgs.limine-full;
-    maxGenerations = null;
+    maxGenerations = 5;
     style = {
       graphicalTerminal = {};
       interface = {};

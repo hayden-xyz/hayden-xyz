@@ -365,6 +365,22 @@
         "type": "github"
       }
     },
+    "ov02c10-fix": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1766436844,
+        "narHash": "sha256-7t8wUaYxZj+ER4t5qcyxDaMbB18jyiD47BoBdZUK4xE=",
+        "owner": "abdallah-alkanani",
+        "repo": "galaxybook3-ov02c10-fix",
+        "rev": "b9f2f9ebfb034dd7497ce013e9c913049a36d446",
+        "type": "github"
+      },
+      "original": {
+        "owner": "abdallah-alkanani",
+        "repo": "galaxybook3-ov02c10-fix",
+        "type": "github"
+      }
+    },
     "plasma-manager": {
       "inputs": {
         "home-manager": [
@@ -401,6 +417,7 @@
         "nixcord": "nixcord",
         "nixpkgs": "nixpkgs_3",
         "nixpkgs-stable": "nixpkgs-stable",
+        "ov02c10-fix": "ov02c10-fix",
         "plasma-manager": "plasma-manager",
         "tidaLuna": "tidaLuna"
       }

@@ -31,6 +31,7 @@ in
   hardware.enableRedistributableFirmware = true;
   environment.systemPackages = with pkgs; [
     libcamera
+    libcamera-qcam
     v4l-utils
   ];
 

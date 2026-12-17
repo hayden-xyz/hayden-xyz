@@ -12,6 +12,7 @@
 
     ## stress testing ##
     memtest_vulkan
+    s-tui
 
     ## ttys ##
     ghostty
@@ -22,6 +23,7 @@
     oh-my-posh
 
     ## development tools ##
+    antigravity-cli
     git
 
     ## cli tools ##
@@ -31,6 +33,7 @@
     fzf
     usbutils
     pciutils
+    tree
 
     ## editors ##
     micro-full

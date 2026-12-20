@@ -10,8 +10,9 @@
     enable = true;
     user = "hayden";
     discord = {
-      equicord.enable = true;
-      vencord.enable = false;
+      electron.enable = true;
+      #equicord.enable = true;
+      #vencord.enable = false;
     };
     # theming
     quickCss = "/* css goes here */";

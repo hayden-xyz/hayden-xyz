@@ -29,10 +29,10 @@
 
     ## Music ##
     inputs.tidaLuna.packages.${stdenv.hostPlatform.system}.default #Tidal client mod
+    #tidal-hifi
 
     ## IDEs ##
     kate
-    stable.greenfoot
     stable.eclipses.eclipse-java
 
     ## Document scanning / editing ##

@@ -35,5 +35,9 @@
     environment.systemPackages = with pkgs; [
       wike
     ];
+    # Explicitly enable fingerprint authentication for sudo and common login managers
+#     security.pam.services = {
+#       gdm-fingerprint.fprintAuth = true;
+#     };
   };
 }

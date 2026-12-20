@@ -58,6 +58,9 @@
       url = "github:abdallah-alkanani/galaxybook3-ov02c10-fix";
       flake = false;
     };
+    niri = {
+      url = "github:sodiboo/niri-flake";
+    };
   };
 
   outputs = {
@@ -72,6 +75,7 @@
     galaxybook-fixes,
     auto-cpufreq,
     nix-flatpak,
+    niri,
     ...
     }@inputs:
     let
@@ -90,6 +94,7 @@
           };
           modules = [
             #chaotic.nixosModules.default
+            niri.nixosModules.niri
             catppuccin.nixosModules.catppuccin
             home-manager.nixosModules.home-manager
             machineDir

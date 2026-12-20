@@ -15,7 +15,6 @@
     s-tui
 
     ## ttys ##
-    ghostty
 
     ## cli customization ##
     cava
@@ -43,5 +42,6 @@
 
     ## language servers (LSPs) ##
     nixd
+    nil
   ];
 }

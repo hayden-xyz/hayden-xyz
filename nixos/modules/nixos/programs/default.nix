@@ -3,7 +3,6 @@
 {
   imports = [
     ./apps.nix
-    ./cli.nix
     ./discord.nix
     ./gaming.nix
     ./git.nix

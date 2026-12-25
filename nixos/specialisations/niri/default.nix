@@ -22,6 +22,8 @@
       swayidle           # Idle daemon (turns off OLED panel)
       brightnessctl      # Backlight control
       xwayland-satellite # Needed if you run any X11 apps under niri
+
+      #plasma-integration # Theme compat plugin
     ];
 
     # Wayland/screen-sharing portals scoped to niri

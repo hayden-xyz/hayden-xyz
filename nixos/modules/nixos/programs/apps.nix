@@ -9,36 +9,68 @@
       enable = true;
       package = pkgs.jdk;
     };
-#     thunderbird = {
-#       enable = true;
-#     };
   };
-  environment.systemPackages = with pkgs; with pkgs.kdePackages; [
-    ## Browsers ##
-    #brave
+  environment.systemPackages =
+    let
+      system = pkgs.stdenv.hostPlatform.system;
+      tidaLuna = inputs.tidaLuna.packages.${system}.default;
 
-    ## Messengers ##
-    element-desktop
-    signal-desktop
-    #neochat # kde matrix client
+      guiApps = with pkgs; [
+        # Browsers
+        #brave
 
-    ## Email clients ##
-    kmail
-    kmailtransport
-    kmail-account-wizard
+        # Communication
+        element-desktop
+        signal-desktop
+        kdePackages.kmail
+        kdePackages.kmailtransport
+        kdePackages.kmail-account-wizard
 
-    ## Music ##
-    inputs.tidaLuna.packages.${stdenv.hostPlatform.system}.default #Tidal client mod
-    #tidal-hifi
+        # Music & Video
+        tidaLuna
 
-    ## IDEs ##
-    kate
-    stable.eclipses.eclipse-java
+        # Development
+        kdePackages.kate
+        stable.eclipses.eclipse-java
 
-    ## Document scanning / editing ##
-    simple-scan
+        # Utilities
+        simple-scan
+        ausweisapp
+      ];
+      # :3
+      cliTools = with pkgs; [
+        # System info & monitoring
+        fastfetch
+        hyfetch
+        btop
+        memtest_vulkan
+        s-tui
 
-    ## other apps ##
-    ausweisapp
-  ];
+        # Shell & Terminal eye-candy
+        cava
+        pipes-rs
+        oh-my-posh
+
+        # Development
+        antigravity-cli
+
+        # Core Utilities & Editors
+        wget
+        unzip
+        unrar
+        fzf
+        usbutils
+        pciutils
+        tree
+        git
+        micro-full
+        scrcpy
+
+        # LSPs
+        nixd
+        nil
+      ];
+    in
+    guiApps ++ cliTools;
 }
+# ha, you found me ;)

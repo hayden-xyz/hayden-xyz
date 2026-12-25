@@ -10,10 +10,20 @@
     #./webcam.nix
   ];
   hardware = {
+    graphics = {
+      enable = true;
+      extraPackages = with pkgs; [
+        intel-media-driver
+        vpl-gpu-rt # for Intel Quick Sync / newer media acceleration
+      ];
+    };
     samsungGalaxyBook = {
       speakerFix940xfg.enable = true; # enable the speaker fix
       ov02c10ClockFix.enable = true;
     };
   };
   networking.hostName = "nixbook";
+  environment.sessionVariables = {
+    LIBVA_DRIVER_NAME = "iHD";
+  };
 }
